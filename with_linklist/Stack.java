@@ -1,4 +1,4 @@
-package data_structures.with_linklist;
+package with_linklist;
 
 public class Stack {
     Node top; // head;
