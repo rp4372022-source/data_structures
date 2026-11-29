@@ -4,15 +4,6 @@ public class Stack {
     Node top; // head;
     int size = 0;
 
-    class Node {
-        int data;
-        Node next;
-
-        Node(int data) {
-            this.data = data;
-        }
-    }
-
     public void push(int data) {
         Node node = new Node(data);
         node.next = top;
